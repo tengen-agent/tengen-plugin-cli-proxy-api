@@ -15,6 +15,6 @@ function stubProviderAssets(): Plugin {
 
 export default defineConfig({
   plugins: [stubProviderAssets()],
-  esbuild: { jsx: "automatic" },
+  oxc: { jsx: { runtime: "automatic", importSource: "react" } },
   test: { environment: "jsdom", include: ["test/**/*.test.ts", "test/**/*.test.tsx"] }
 });

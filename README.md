@@ -77,7 +77,7 @@ stream cancellation, image input, tool calls, restart persistence and single-att
 and API-call quota transport. Temporary data and processes are cleaned up. Real provider OAuth, quota responses,
 and image generation still require account-backed acceptance tests before release. Mac x64 under Rosetta checks the x64 binaries, not Intel hardware; Windows/Linux native checks are configured in CI and must run before claiming those platforms passed.
 
-Development checks: run `npm install`, `npm run check`, `npm run test`, and `npm run build` in this directory.
+Development checks: run `pnpm install --frozen-lockfile`, `pnpm run check`, `pnpm run test`, and `pnpm run build` in this directory.
 The configuration template, bilingual details and provenance files are emitted into `dist/assets`, so the ZIP
 contains every manifest resource even with the currently published packaging tool. The tool still warns about its
 default `@tengen/ui` shared entry; this plugin does not import that unavailable package and uses its own small controls.

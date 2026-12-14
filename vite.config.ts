@@ -40,8 +40,5 @@ export default defineConfig({
     // the relative base above, Vite resolves them against import.meta.url at runtime.
     assetsInlineLimit: 0
   },
-  esbuild: {
-    jsx: "automatic",
-    jsxImportSource: "react"
-  }
+  oxc: { jsx: { runtime: "automatic", importSource: "react" } }
 });
